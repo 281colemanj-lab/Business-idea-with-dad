@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    @apply text-gray-900 antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .btn-orange {
+    @apply bg-orange-500 text-white font-semibold px-6 py-3 rounded-lg transition-opacity hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-orange-400 focus:ring-offset-2;
+    background-color: #E85D20;
+  }
+
+  .btn-navy {
+    @apply text-white font-semibold px-6 py-3 rounded-lg transition-opacity hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2;
+    background-color: #1B3A6B;
+  }
+
+  .btn-navy-outline {
+    @apply font-semibold px-6 py-3 rounded-lg border-2 transition-all hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2;
+    border-color: #1B3A6B;
+    color: #1B3A6B;
+  }
+
+  .form-input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:border-transparent transition-colors;
+    --tw-ring-color: #E85D20;
+  }
+
+  .form-input:focus {
+    border-color: #E85D20;
+    box-shadow: 0 0 0 2px rgba(232, 93, 32, 0.2);
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-md overflow-hidden;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold mb-4;
+    color: #1B3A6B;
+  }
+}
+
+@layer utilities {
+  .text-navy {
+    color: #1B3A6B;
+  }
+
+  .bg-navy {
+    background-color: #1B3A6B;
+  }
+
+  .text-orange {
+    color: #E85D20;
+  }
+
+  .bg-orange {
+    background-color: #E85D20;
+  }
+
+  .border-orange {
+    border-color: #E85D20;
+  }
+
+  .border-navy {
+    border-color: #1B3A6B;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
