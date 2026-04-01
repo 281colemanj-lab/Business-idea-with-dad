@@ -228,7 +228,6 @@ export default function ProductVisual({ light = false }) {
       <ellipse cx="150" cy="168" rx="8" ry="6" fill="#fbbf24" opacity="0.7" />
 
       {/* Right balaclava hook */}
-      <path d="M 358" y1="145" Q 375 145 375 158 Q 375 168 365 168" stroke={armColor} strokeWidth="3" fill="none" strokeLinecap="round" />
       <path d="M 358 145 Q 375 145 375 158 Q 375 168 365 168" stroke={armColor} strokeWidth="3" fill="none" strokeLinecap="round" />
       {/* Balaclava shape */}
       <ellipse cx="370" cy="174" rx="11" ry="13" fill="#f59e0b" opacity="0.9" filter="url(#gloveShadow)" />
